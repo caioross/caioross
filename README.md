@@ -169,13 +169,13 @@ const caio = {
 <br/>
 
 <!--START_SECTION:activity-->
-1. 🚀 Published release [solitary10 v1.0.0](https://github.com/caioross/solitary10/releases/tag/v1.0.0) in [caioross/solitary10](https://github.com/caioross/solitary10)
-2. ❗ Opened issue [#1](https://github.com/nikarlsefni/Curso_Python/issues/1) in [nikarlsefni/Curso_Python](https://github.com/nikarlsefni/Curso_Python)
-3. ❗ Opened issue [#1](https://github.com/ValaTres/Curso_Python/issues/1) in [ValaTres/Curso_Python](https://github.com/ValaTres/Curso_Python)
-4. ❗ Opened issue [#1](https://github.com/Rafa-7-Dev/Curso_PythonData/issues/1) in [Rafa-7-Dev/Curso_PythonData](https://github.com/Rafa-7-Dev/Curso_PythonData)
-5. 💪 Opened PR [#3](https://github.com/caioross/perfin_02/pull/3) in [caioross/perfin_02](https://github.com/caioross/perfin_02)
-6. ❗ Opened issue [#2](https://github.com/caioross/perfin_02/issues/2) in [caioross/perfin_02](https://github.com/caioross/perfin_02)
-7. 🎉 Merged PR [#137](https://github.com/caioross/CodeRacer/pull/137) in [caioross/CodeRacer](https://github.com/caioross/CodeRacer)
+1. 🎉 Merged PR [#74](https://github.com/caioross/Laguna_Translate/pull/74) in [caioross/Laguna_Translate](https://github.com/caioross/Laguna_Translate)
+2. 🔒 Closed issue [#61](https://github.com/caioross/Laguna_Translate/issues/61) in [caioross/Laguna_Translate](https://github.com/caioross/Laguna_Translate)
+3. 💪 Opened PR [#74](https://github.com/caioross/Laguna_Translate/pull/74) in [caioross/Laguna_Translate](https://github.com/caioross/Laguna_Translate)
+4. 🚀 Published release [solitary10 v1.0.0](https://github.com/caioross/solitary10/releases/tag/v1.0.0) in [caioross/solitary10](https://github.com/caioross/solitary10)
+5. ❗ Opened issue [#1](https://github.com/nikarlsefni/Curso_Python/issues/1) in [nikarlsefni/Curso_Python](https://github.com/nikarlsefni/Curso_Python)
+6. ❗ Opened issue [#1](https://github.com/ValaTres/Curso_Python/issues/1) in [ValaTres/Curso_Python](https://github.com/ValaTres/Curso_Python)
+7. ❗ Opened issue [#1](https://github.com/Rafa-7-Dev/Curso_PythonData/issues/1) in [Rafa-7-Dev/Curso_PythonData](https://github.com/Rafa-7-Dev/Curso_PythonData)
 8. 💪 Opened PR [#137](https://github.com/caioross/CodeRacer/pull/137) in [caioross/CodeRacer](https://github.com/caioross/CodeRacer)
 <!--END_SECTION:activity-->
 
