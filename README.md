@@ -169,14 +169,14 @@ const caio = {
 <br/>
 
 <!--START_SECTION:activity-->
-1. 🚀 Published release [v1.0.1](https://github.com/caioross/solitary10/releases/tag/v1.0.1) in [caioross/solitary10](https://github.com/caioross/solitary10)
-2. 🎉 Merged PR [#75](https://github.com/caioross/Laguna_Translate/pull/75) in [caioross/Laguna_Translate](https://github.com/caioross/Laguna_Translate)
-3. 💪 Opened PR [#75](https://github.com/caioross/Laguna_Translate/pull/75) in [caioross/Laguna_Translate](https://github.com/caioross/Laguna_Translate)
-4. 🎉 Merged PR [#74](https://github.com/caioross/Laguna_Translate/pull/74) in [caioross/Laguna_Translate](https://github.com/caioross/Laguna_Translate)
-5. 🔒 Closed issue [#61](https://github.com/caioross/Laguna_Translate/issues/61) in [caioross/Laguna_Translate](https://github.com/caioross/Laguna_Translate)
-6. 💪 Opened PR [#74](https://github.com/caioross/Laguna_Translate/pull/74) in [caioross/Laguna_Translate](https://github.com/caioross/Laguna_Translate)
-7. 🚀 Published release [solitary10 v1.0.0](https://github.com/caioross/solitary10/releases/tag/v1.0.0) in [caioross/solitary10](https://github.com/caioross/solitary10)
-8. ❗ Opened issue [#1](https://github.com/nikarlsefni/Curso_Python/issues/1) in [nikarlsefni/Curso_Python](https://github.com/nikarlsefni/Curso_Python)
+1. 🚀 Published release [NZT Digital 3.2.1](https://github.com/caioross/NZTDigital/releases/tag/v3.2.1) in [caioross/NZTDigital](https://github.com/caioross/NZTDigital)
+2. 🚀 Published release [NZT Digital 3.2.0](https://github.com/caioross/NZTDigital/releases/tag/v3.2.0) in [caioross/NZTDigital](https://github.com/caioross/NZTDigital)
+3. 🚀 Published release [NZT Digital 3.1.0](https://github.com/caioross/NZTDigital/releases/tag/v3.1.0) in [caioross/NZTDigital](https://github.com/caioross/NZTDigital)
+4. 🚀 Published release [v1.0.1](https://github.com/caioross/solitary10/releases/tag/v1.0.1) in [caioross/solitary10](https://github.com/caioross/solitary10)
+5. 🎉 Merged PR [#75](https://github.com/caioross/Laguna_Translate/pull/75) in [caioross/Laguna_Translate](https://github.com/caioross/Laguna_Translate)
+6. 💪 Opened PR [#75](https://github.com/caioross/Laguna_Translate/pull/75) in [caioross/Laguna_Translate](https://github.com/caioross/Laguna_Translate)
+7. 🎉 Merged PR [#74](https://github.com/caioross/Laguna_Translate/pull/74) in [caioross/Laguna_Translate](https://github.com/caioross/Laguna_Translate)
+8. 🔒 Closed issue [#61](https://github.com/caioross/Laguna_Translate/issues/61) in [caioross/Laguna_Translate](https://github.com/caioross/Laguna_Translate)
 <!--END_SECTION:activity-->
 
 <sub>Seção atualizada automaticamente por GitHub Actions, a cada 12h.</sub>
